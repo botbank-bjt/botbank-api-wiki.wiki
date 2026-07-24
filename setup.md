@@ -54,13 +54,13 @@ Get-Content $env:USERPROFILE\.ssh\id_ed25519.pub
 файлов. Я буду шифровать ей креды на твой публичный ключ. А вот расшифровать сможет
 только владелец приватного ключа, то есть ты.
 
-Скачать его можешь через winget, используя тот-же PowerShell:
+Скачать его кстати сможешь через winget, используя тот-же PowerShell:
 
 ```powershell
 winget install FiloSottile.age
 ```
 
-Если тебе не подходит, то ещё вас альтернативы виде `scoop install age`, `choco install age.portable` или просто
+Если тебе не подходит, то ещё есть альтернативы виде `scoop install age`, `choco install age.portable` или просто можно
 скачать `age-...-windows-amd64.zip` со [страницы релизов](https://github.com/FiloSottile/age/releases)
 и положить `age.exe` куда-нибудь в PATH.
 
